@@ -23,3 +23,5 @@
 - [웹폰트 이용하기](https://ms3864.tistory.com/384)
 
 - [jwt로 인증하기](https://ms3864.tistory.com/397)
+
+- [swap memory 설정하기](https://ms3864.tistory.com/398)
